@@ -1,12 +1,45 @@
-# React + Vite
+# Web3 Wallet - Learning Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This project is a **simple web-based wallet** built with **React, Vite, and Tailwind CSS**.  
+It is designed as a **learning assignment** to understand the basics of:
 
-Currently, two official plugins are available:
+- Generating mnemonics (seed phrases) using `bip39`
+- Creating **Solana** and **Ethereum** wallets from a mnemonic
+- Displaying public addresses
+- Adding interactive UI features like copy-to-clipboard
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> ⚠️ This project is **not for production**. It’s purely for learning and experimentation.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- Generate a **new mnemonic (seed phrase)**
+- Add multiple **Solana wallets** from the mnemonic
+- Add multiple **Ethereum wallets** from the mnemonic
+- Show **public addresses** for each wallet
+- **Copy address** to clipboard
+- Simple and responsive **dark-themed UI**
+
+---
+
+## Tech Stack
+
+- **React** – UI framework  
+- **Vite** – Build tool for fast development  
+- **Tailwind CSS** – Styling & responsive design  
+- **bip39** – Mnemonic generation  
+- **ed25519-hd-key** – Key derivation for Solana  
+- **tweetnacl** – Keypair creation for Solana  
+- **ethers.js** – Ethereum wallet
+- **@solana/web3.js** – Solana wallet
+
+---
+
+## Installation
+
+1. Clone the repository:  
+```bash
+git clone <your-repo-url>
+cd web3-wallet
